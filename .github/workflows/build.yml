@@ -1,0 +1,36 @@
+
+name: Build Next.js
+
+on:
+  push:
+ branches: \[main\]
+  workflow_dispatch:
+
+jobs:
+  build:
+ runs-on: ubuntu-latest
+ steps:
+ - uses: actions/checkout@v4
+
+ - uses: actions/setup-node@v4
+ with:
+ node-version: 20
+ cache: npm
+
+ - name: Install
+ run: npm ci
+
+ - name: Build
+ run: npm run build
+ env:
+ NODE_OPTIONS: --max-old-space-size=4096
+
+ - name: Package
+ run: tar -czf deploy.tar.gz .next package.json package-lock.json public
+
+ - name: Upload artifact
+ uses: actions/upload-artifact@v4
+ with:
+ name: deploy
+ path: deploy.tar.gz
+ retention-days: 7
