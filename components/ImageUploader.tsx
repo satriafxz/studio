@@ -9,19 +9,19 @@ type UploadedImage = {
 };
 
 export default function ImageUploader() {
-  const \[images, setImages\] = useState<UploadedImage\[\]>(\[\]);
+  const [images, setImages\] = useState<UploadedImage[\]>([\]);
 
   function handleFiles(e: React.ChangeEvent<HTMLInputElement>) {
  const files = e.target.files;
  if (!files) return;
 
- const newImages: UploadedImage\[\] = Array.from(files).map((file) => ({
+ const newImages: UploadedImage[\] = Array.from(files).map((file) => ({
  id: crypto.randomUUID(),
  url: URL.createObjectURL(file),
  name: file.name,
  }));
 
- setImages((prev) => \[...prev, ...newImages\]);
+ setImages((prev) => [...prev, ...newImages\]);
  e.target.value = "";
   }
 
