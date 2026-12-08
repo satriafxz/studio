@@ -1,10 +1,10 @@
 import comics from "@/data/comics.json";
 
-export type Comic = (typeof comics)\[number\];
+export type Comic = (typeof comics)[number];
 
-export function getAllComics(): Comic\[\] {
-  return \[...comics\].sort(
- (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
+export function getAllComics(): Comic[] {
+  return [...comics].sort(
+    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime()
   );
 }
 
