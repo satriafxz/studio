@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "petualangan-hujan",
+    "judul": "Petualangan di Hujan",
+    "deskripsi": "Komik pendek tentang hujan pertama musim ini.",
+    "thumbnail": "/komik/petualangan-hujan/cover.jpg",
+    "panels": [
+      "/komik/petualangan-hujan/panel-1.jpg",
+      "/komik/petualangan-hujan/panel-2.jpg"
+    ],
+    "createdAt": "2026-12-01"
+  },
+  {
+    "slug": "komik-kedua",
+    "judul": "Judul Komik Kedua",
+    "deskripsi": "Deskripsi singkat komik kedua.",
+    "thumbnail": "/komik/komik-kedua/cover.jpg",
+    "panels": [
+      "/komik/komik-kedua/panel-1.jpg"
+    ],
+    "createdAt": "2026-12-07"
+  }
+]
